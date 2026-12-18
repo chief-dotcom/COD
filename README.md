@@ -1,2 +1,2 @@
-# COD
+# brighton
 Checkmate
